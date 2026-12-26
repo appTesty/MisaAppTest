@@ -1,0 +1,11 @@
+<script>
+  const ua = navigator.userAgent;
+  // iPhone, iPad, iPod, Macintosh(Mac 및 데스크톱 모드 iPad 포함) 감지
+  const isApple = /iPhone|iPad|iPod|Macintosh/i.test(ua);
+
+  if (isApple) {
+    window.location.replace("https://apple.com");
+  } else {
+    window.location.replace("https://google.com");
+  }
+</script>
